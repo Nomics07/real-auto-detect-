@@ -1,0 +1,25 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', sans-serif; background:#f4f7fa; color:#333; line-height:1.6; }
+
+.container { max-width:600px; margin:2rem auto; padding:1.5rem; background:#fff; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,.08); }
+
+h1 { text-align:center; margin-bottom:1rem; color:#1a73e8; }
+h2 { margin:0; font-size:1rem; color:#555; }
+
+.input-section { margin-bottom:1rem; }
+#sourceText { width:100%; padding:.8rem; font-size:1rem; border:1px solid #ccc; border-radius:8px; resize:none; }
+
+.lang-controls { display:flex; gap:.5rem; margin-top:.6rem; align-items:center; }
+.lang-controls select { flex:1; padding:.5rem; font-size:.95rem; border:1px solid #ccc; border-radius:6px; }
+#swapBtn { background:#1a73e8; color:#fff; border:none; padding:.4rem .6rem; border-radius:50%; cursor:pointer; font-size:1.1rem; }
+
+#translateBtn { width:100%; padding:.9rem; font-size:1.1rem; background:#1a73e8; color:#fff; border:none; border-radius:8px; margin-bottom:1rem; transition:background .2s; }
+#translateBtn:hover { background:#0d5bbd; }
+
+.actions button { background:none; border:none; font-size:1.3rem; margin-left:.4rem; cursor:pointer; }
+
+.output-section { border:1px solid #e0e0e0; border-radius:8px; padding:1rem; background:#fafafa; }
+.result-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:.5rem; }
+.translated-box { min-height:80px; padding:.6rem; background:#fff; border:1px solid #eee; border-radius:6px; white-space:pre-wrap; word-break:break-word; }
+
+footer { text-align:center; margin-top:1.5rem; color:#777; font-size:.85rem; }

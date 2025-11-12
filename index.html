@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Language Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Language Translator</h1>
+
+    <div class="input-section">
+      <textarea id="sourceText" placeholder="Enter text to translate..." rows="5"></textarea>
+
+      <div class="lang-controls">
+        <select id="sourceLang">
+          <option value="auto">Detect language</option>
+        </select>
+
+        <button id="swapBtn" title="Swap languages">Swap</button>
+
+        <select id="targetLang"></select>
+      </div>
+    </div>
+
+    <button id="translateBtn">Translate</button>
+
+    <div class="output-section">
+      <div class="result-header">
+        <h2 id="detectedLang"></h2>
+        <div class="actions">
+          <button id="copyBtn" title="Copy">Copy</button>
+          <button id="speakBtn" title="Speak">Speak</button>
+        </div>
+      </div>
+      <div id="translatedText" class="translated-box"></div>
+    </div>
+
+    <footer>
+      <small>Powered nomics </small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
